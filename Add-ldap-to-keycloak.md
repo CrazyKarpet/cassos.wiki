@@ -9,10 +9,12 @@ cn=user-ro,dc=cpnv-cas1,dc=ch
 ## Configure client
 ![image](https://github.com/CrazyKarpet/cassos/assets/70370923/ed982953-3935-444d-94ad-35201730c0e7)
 ![image](https://github.com/CrazyKarpet/cassos/assets/70370923/973e82da-f06d-4509-bfae-ecb35d5011aa)
-
-
-# miniorange
+![image](https://github.com/CrazyKarpet/cassos/assets/70370923/252abee6-b6da-4e1a-977d-a5570eb2000c)
 ![image](https://github.com/CrazyKarpet/cassos/assets/70370923/f5df7c1f-2b1d-4b83-81ed-7902baac5907)
+![image](https://github.com/CrazyKarpet/cassos/assets/70370923/401d7ecd-4c17-46cc-a6e3-28f1b5218265)
+![image](https://github.com/CrazyKarpet/cassos/assets/70370923/f891035e-4f25-4cd5-97f1-1e5cbc7c5e1f)
+
+
 
 
 
