@@ -48,3 +48,7 @@ DOcumentation
 ![image](https://github.com/CrazyKarpet/cassos/assets/47849716/abb606e6-48c0-4a58-b91f-2c20e7f91cfd)
 ![image](https://github.com/CrazyKarpet/cassos/assets/47849716/4e8458be-f470-4b8b-b9b5-6eb1077c2738)
 
+## Optional : test user avec des droits admin dans wordpress
+![image](https://github.com/CrazyKarpet/cassos/assets/48351164/4b895298-e26d-4bbc-8e5f-ff9d69639dab)
+![image](https://github.com/CrazyKarpet/cassos/assets/48351164/5eed5c94-4568-4b19-9c93-b0511db8f4a4)
+> Ajouter un mail pour pouvoir valider la config quand on change les droits
