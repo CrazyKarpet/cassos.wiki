@@ -35,7 +35,7 @@ DOcumentation
 ![image](https://github.com/CrazyKarpet/cassos/assets/47849716/a9b2511d-10f0-4026-ae7b-01ed74f17c94)
 ### Copier Authorization Endpoint dans openID endpoint
 ![image](https://github.com/CrazyKarpet/cassos/assets/47849716/b6605004-7054-4063-923c-348303e03542)
-### Changer le localhost par l'IP de la carte docker 0
+### Changer le localhost par l'IP de la carte docker 0 ou bien l'addresse ip de la machine qui héberge les dockers
 ![image](https://github.com/CrazyKarpet/cassos/assets/47849716/aecd03ea-c79d-432f-92ad-98eea2ae097b)
 ### Pareil pour Token Endpoint
 
