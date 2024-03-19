@@ -17,7 +17,7 @@ DOcumentation
 
 
 ### Realm settings
-![image](https://github.com/CrazyKarpet/cassos/assets/47849716/f17b799c-480f-4ac5-818f-c589d1acbf8c)
+![image](https://github.com/CrazyKarpet/cassos/assets/48351164/0cf9fc99-cb9f-48dc-b722-e5e6994c24c7)
 ### ouvrire "OpenID endpoint configuration"
 ![image](https://github.com/CrazyKarpet/cassos/assets/47849716/b9b8ccb0-19bb-49e4-9107-0257fce565b7)
 
