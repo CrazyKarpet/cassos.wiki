@@ -4,8 +4,8 @@
 ```
 cn=user-ro,dc=cpnv-cas1,dc=ch
 ```
-![image](https://github.com/CrazyKarpet/cassos/assets/70370923/c6d7c959-1bff-4832-bf12-3158620869be)
-![image](https://github.com/CrazyKarpet/cassos/assets/70370923/c818bee3-3aa6-4d32-9d87-95b75c873532)
+![image](https://github.com/CrazyKarpet/cassos/assets/48351164/c7a6599d-97cc-4c91-b773-eb84438bee19)
+![image](https://github.com/CrazyKarpet/cassos/assets/48351164/1d102621-5b0b-4c31-87ce-3e321641435e)
 ## Configure client
 ![image](https://github.com/CrazyKarpet/cassos/assets/70370923/ed982953-3935-444d-94ad-35201730c0e7)
 ![image](https://github.com/CrazyKarpet/cassos/assets/70370923/973e82da-f06d-4509-bfae-ecb35d5011aa)
