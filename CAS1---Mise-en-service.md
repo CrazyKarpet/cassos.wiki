@@ -108,7 +108,7 @@ sudo docker network ls
 
 Depuis la VM Linux
 ```
-git clone X
+git clone https://github.com/CrazyKarpet/cassos.git
 ```
 
 Ce déplacer dans le dossier cloné puis lancer l'infrastructure
