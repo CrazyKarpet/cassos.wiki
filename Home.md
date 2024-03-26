@@ -1,4 +1,4 @@
-Welcome to the cassos wiki!
+Welcome to the cas1 wiki!
 
 [Mise en service](https://github.com/CrazyKarpet/cassos/wiki/CAS1---Mise-en-service)
 
