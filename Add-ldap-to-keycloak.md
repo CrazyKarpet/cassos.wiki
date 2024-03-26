@@ -2,7 +2,13 @@
 ![image](https://github.com/CrazyKarpet/cassos/assets/70370923/1cb75c45-7d99-4db0-9f94-c88c6a6b1456)
 ![image](https://github.com/CrazyKarpet/cassos/assets/70370923/aa68aa65-093e-4b72-9aa7-f90f3a84faf8)
 ```
-cn=user-ro,dc=cpnv-cas1,dc=ch
+Bind DN : 
+cn=admin, dc=cpnv-cas1,dc=ch
+pass123
+
+Users DN :
+ou=People,dc=cpnv-cas1,dc=ch
+
 ```
 ![image](https://github.com/CrazyKarpet/cassos/assets/48351164/c7a6599d-97cc-4c91-b773-eb84438bee19)
 ![image](https://github.com/CrazyKarpet/cassos/assets/48351164/1d102621-5b0b-4c31-87ce-3e321641435e)
