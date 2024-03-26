@@ -116,6 +116,7 @@ Ce déplacer dans le dossier cloné puis lancer l'infrastructure
 sudo docker compose up -d
 ```
 
+Configurer le keycloak comme dans la documentation et tester
 
 ### Sauvegarde et restauration
 
