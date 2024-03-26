@@ -119,6 +119,4 @@ sudo docker compose up -d
 
 ### Sauvegarde et restauration
 
-Docker Hub ?
-Clé USB ?
-AWS ???
+Grace aux volumes on peut faire docker compose up et down et l'infra est toujours la avec la bonne configuration
